@@ -1,0 +1,2028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RYZE Media — Raise Your Zone Everyday</title>
+  <meta name="description" content="RYZE Media: Cameroon's sports media agency. Digital marketing, content production, athlete commercialization. YouTube: @RYZEMedia78 | IG: @raiseyourzoneeveryday" />
+  <meta name="theme-color" content="#0B0B0B" />
+  <meta property="og:title" content="RYZE Media — Raise Your Zone Everyday" />
+  <meta property="og:description" content="Sports media, content production, and athlete commercialization for Cameroon and Central Africa." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <style>
+    /* ── CUSTOM PROPERTIES ────────────────────────────────────── */
+    :root {
+      --bg:       #0B0B0B;
+      --panel:    #111111;
+      --panel-2:  #161616;
+      --text:     #F5F5F5;
+      --muted:    #888888;
+      --gold:     #D4A017;
+      --gold-dim: rgba(212,160,23,0.12);
+      --gold-line:rgba(212,160,23,0.30);
+      --line:     rgba(255,255,255,0.09);
+      --radius:   2px;
+      --ease:     0.22s ease;
+      --hdr:      68px;
+    }
+
+    /* ── RESET ─────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(14px, 1.35vw, 16px);
+      line-height: 1.68;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img, svg { display: block; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; background: none; font: inherit; }
+    ul { list-style: none; }
+
+    /* ── TYPE SYSTEM ───────────────────────────────────────────── */
+    .label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.20em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .section-label::after {
+      content: '';
+      display: block;
+      width: 36px;
+      height: 1px;
+      background: var(--gold);
+      opacity: 0.55;
+    }
+
+    .headline-xl {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(60px, 10vw, 116px);
+      line-height: 0.90;
+      letter-spacing: 0.025em;
+    }
+
+    .headline-lg {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(40px, 6vw, 72px);
+      line-height: 0.93;
+      letter-spacing: 0.02em;
+    }
+
+    .headline-md {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: clamp(18px, 2.2vw, 24px);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    p { color: var(--muted); line-height: 1.72; }
+
+    /* ── LAYOUT ────────────────────────────────────────────────── */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 clamp(20px, 4vw, 52px);
+    }
+
+    section { padding: clamp(72px, 9vw, 128px) 0; position: relative; }
+
+    .sep {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--line) 25%, var(--gold-line) 55%, transparent);
+    }
+
+    /* ── BUTTONS ───────────────────────────────────────────────── */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border-radius: var(--radius);
+      transition: all var(--ease);
+      min-height: 44px;
+      white-space: nowrap;
+    }
+    .btn svg { width: 13px; height: 13px; flex-shrink: 0; }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #0B0B0B;
+    }
+    .btn-primary:hover {
+      background: #dfac1c;
+      transform: translateY(-1px);
+      box-shadow: 0 6px 24px rgba(212,160,23,0.28);
+    }
+    .btn-primary:active { transform: translateY(0); }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    .btn-ghost:hover {
+      border-color: var(--gold-line);
+      color: var(--gold);
+    }
+
+    /* ── SOCIAL ICONS ──────────────────────────────────────────── */
+    .social-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .social-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px; height: 34px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      color: var(--muted);
+      transition: border-color var(--ease), color var(--ease), background var(--ease);
+      flex-shrink: 0;
+    }
+    .social-icon svg { width: 16px; height: 16px; display: block; }
+    .social-icon:hover {
+      border-color: var(--gold-line);
+      color: var(--gold);
+      background: var(--gold-dim);
+    }
+    .social-icon-lg { width: 40px; height: 40px; }
+    .social-icon-lg svg { width: 18px; height: 18px; }
+
+    /* ── HEADER ────────────────────────────────────────────────── */
+    .site-header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      height: var(--hdr);
+      background: rgba(11,11,11,0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+      transition: background var(--ease);
+    }
+    .site-header.scrolled { background: rgba(11,11,11,0.97); }
+
+    .hdr-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: var(--hdr);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .brand-text { line-height: 1; }
+    .brand-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 21px;
+      letter-spacing: 0.12em;
+      color: var(--text);
+    }
+    .brand-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .site-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .site-nav a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color var(--ease);
+      padding: 4px 0;
+      position: relative;
+    }
+    .site-nav a::after {
+      content: '';
+      position: absolute;
+      bottom: -2px; left: 0; right: 0;
+      height: 1px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--ease);
+    }
+    .site-nav a:hover { color: var(--text); }
+    .site-nav a:hover::after { transform: scaleX(1); }
+
+    .hdr-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .hdr-social-divider {
+      width: 1px; height: 20px;
+      background: var(--line);
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 900px) {
+      .hdr-social-row { display: none; }
+      .hdr-social-divider { display: none; }
+    }
+
+    /* Hamburger */
+    .menu-btn {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 44px; height: 44px;
+      padding: 8px;
+    }
+    .menu-btn span {
+      display: block;
+      width: 22px; height: 2px;
+      background: var(--text);
+      transition: all 0.24s ease;
+      transform-origin: center;
+    }
+    .menu-btn.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .menu-btn.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .menu-btn.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile overlay nav */
+    .mob-nav {
+      display: none;
+      position: fixed;
+      top: var(--hdr); left: 0; right: 0;
+      background: var(--panel);
+      border-bottom: 1px solid var(--line);
+      z-index: 199;
+      padding: 20px clamp(20px,4vw,52px) 28px;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .mob-nav.open { display: flex; }
+    .mob-nav a {
+      display: block;
+      padding: 13px 0;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      transition: color var(--ease);
+    }
+    .mob-nav a:hover { color: var(--gold); }
+    .mob-nav .btn { margin-top: 18px; width: 100%; justify-content: center; }
+    .mob-nav .mob-social-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 0 0;
+    }
+
+    /* ── HERO ──────────────────────────────────────────────────── */
+    #hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding-top: calc(var(--hdr) + clamp(48px,6vw,80px));
+      padding-bottom: clamp(64px,8vw,100px);
+      overflow: hidden;
+    }
+
+    /* Grid-line background */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 70% 80% at 75% 50%, black 10%, transparent 75%);
+      -webkit-mask-image: radial-gradient(ellipse 70% 80% at 75% 50%, black 10%, transparent 75%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(40px, 6vw, 80px);
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-headline { color: var(--text); margin-bottom: 22px; }
+    .hero-headline .accent { color: var(--gold); }
+
+    .hero-sub {
+      font-size: clamp(14px, 1.4vw, 16px);
+      color: var(--muted);
+      max-width: 430px;
+      margin-bottom: 32px;
+      line-height: 1.75;
+    }
+
+    .hero-ctas {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 0;
+    }
+    .trust-chip {
+      display: flex;
+      align-items: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      gap: 10px;
+    }
+    .trust-chip + .trust-chip::before {
+      content: '';
+      display: block;
+      width: 3px; height: 3px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      opacity: 0.7;
+    }
+
+    /* Hero visual frame */
+    .hero-vis {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+    }
+
+    .hero-frame {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+      aspect-ratio: 1;
+    }
+
+    .hf-outline {
+      position: absolute;
+      inset: 0;
+      border: 1px solid var(--gold-line);
+      clip-path: polygon(8% 0%, 100% 0%, 100% 92%, 92% 100%, 0% 100%, 0% 8%);
+    }
+    .hf-outline-inner {
+      position: absolute;
+      inset: 14px;
+      border: 1px solid var(--line);
+      clip-path: polygon(8% 0%, 100% 0%, 100% 92%, 92% 100%, 0% 100%, 0% 8%);
+    }
+    .hf-corner-tr {
+      position: absolute;
+      top: -1px; right: -1px;
+      width: 52px; height: 52px;
+      border-top: 2px solid var(--gold);
+      border-right: 2px solid var(--gold);
+    }
+    .hf-corner-bl {
+      position: absolute;
+      bottom: -1px; left: -1px;
+      width: 52px; height: 52px;
+      border-bottom: 2px solid var(--gold);
+      border-left: 2px solid var(--gold);
+    }
+
+    .hf-content {
+      position: relative;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: clamp(20px, 3vw, 32px);
+      padding: clamp(28px, 5%, 52px);
+    }
+
+    .stat-item { display: flex; flex-direction: column; gap: 5px; }
+    .stat-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(40px, 5vw, 58px);
+      color: var(--text);
+      line-height: 1;
+      letter-spacing: 0.02em;
+    }
+    .stat-num em { color: var(--gold); font-style: normal; }
+    .stat-desc {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .stat-rule {
+      width: 28px; height: 1px;
+      background: var(--gold-line);
+    }
+
+    /* ── SERVICES ──────────────────────────────────────────────── */
+    #services { background: var(--panel); }
+
+    .section-intro { max-width: 560px; margin-bottom: clamp(40px,5vw,64px); }
+    .section-intro p { margin-top: 14px; }
+
+    .svc-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+
+    .svc-card {
+      background: var(--panel);
+      padding: clamp(24px,3.5vw,44px);
+      position: relative;
+      overflow: hidden;
+      transition: background var(--ease);
+    }
+    .svc-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.32s ease;
+    }
+    .svc-card:hover::before { transform: scaleX(1); }
+    .svc-card:hover { background: var(--panel-2); }
+
+    .svc-num {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 52px;
+      color: var(--gold);
+      opacity: 0.13;
+      line-height: 1;
+      margin-bottom: 14px;
+      transition: opacity var(--ease);
+    }
+    .svc-card:hover .svc-num { opacity: 0.24; }
+
+    .svc-icon {
+      width: 36px; height: 36px;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .svc-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .svc-hook {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .svc-desc {
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.70;
+      margin-bottom: 20px;
+    }
+
+    .svc-list { display: flex; flex-direction: column; gap: 7px; }
+    .svc-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 7px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .svc-list li::before {
+      content: '→';
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    /* ── WHY RYZE ──────────────────────────────────────────────── */
+    #why .why-grid {
+      display: grid;
+      grid-template-columns: 5fr 7fr;
+      gap: clamp(40px,7vw,96px);
+      align-items: start;
+    }
+
+    .why-sticky {
+      position: sticky;
+      top: calc(var(--hdr) + 24px);
+    }
+    .why-sticky p { margin-top: 16px; max-width: 340px; }
+
+    .adv-list { display: flex; flex-direction: column; gap: 24px; }
+
+    .adv-item {
+      padding: 24px 24px 24px 20px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--gold);
+      background: var(--panel);
+      transition: background var(--ease), border-color var(--ease);
+    }
+    .adv-item:hover {
+      background: var(--panel-2);
+      border-color: var(--gold-line);
+      border-left-color: var(--gold);
+    }
+
+    .adv-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .adv-desc { font-size: 13px; color: var(--muted); line-height: 1.68; }
+
+    /* ── RVA ───────────────────────────────────────────────────── */
+    #rva { background: var(--panel); }
+
+    .rva-intro {
+      text-align: center;
+      max-width: 620px;
+      margin: 0 auto clamp(40px,5vw,64px);
+    }
+    .rva-intro .section-label { justify-content: center; }
+    .rva-intro p { margin-top: 14px; }
+
+    .rva-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+    }
+
+    .rva-step {
+      background: var(--panel);
+      padding: clamp(20px,3vw,36px);
+      position: relative;
+      overflow: hidden;
+      transition: background var(--ease);
+    }
+    .rva-step:hover { background: var(--bg); }
+
+    .rva-ghost {
+      position: absolute;
+      top: 12px; right: 14px;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 72px;
+      color: var(--text);
+      opacity: 0.035;
+      line-height: 1;
+      pointer-events: none;
+    }
+
+    .rva-badge {
+      display: inline-block;
+      padding: 3px 9px;
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-line);
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .rva-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(26px,3vw,38px);
+      color: var(--text);
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .rva-desc { font-size: 13px; color: var(--muted); line-height: 1.65; }
+
+    /* ── IMPACT ────────────────────────────────────────────────── */
+    .impact-note {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      opacity: 0.55;
+      margin-top: -10px;
+      margin-bottom: 44px;
+    }
+
+    .impact-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 20px;
+    }
+
+    .imp-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: clamp(22px,3vw,34px);
+      position: relative;
+      overflow: hidden;
+      transition: border-color var(--ease), transform var(--ease);
+    }
+    .imp-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.32s ease;
+    }
+    .imp-card:hover {
+      border-color: var(--gold-line);
+      transform: translateY(-4px);
+    }
+    .imp-card:hover::after { transform: scaleX(1); }
+
+    .imp-type { margin-bottom: 18px; }
+
+    .imp-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .imp-desc { font-size: 13px; color: var(--muted); line-height: 1.68; margin-bottom: 22px; }
+
+    .imp-metrics {
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .metric {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .metric-val {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .metric-lbl {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.10em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    /* ── WHO WE SERVE ──────────────────────────────────────────── */
+    #clients { background: var(--panel); }
+
+    .clients-grid {
+      display: grid;
+      grid-template-columns: repeat(5,1fr);
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      margin-top: clamp(32px,4vw,52px);
+    }
+
+    .cli-card {
+      background: var(--panel);
+      padding: clamp(18px,2.5vw,28px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: background var(--ease);
+    }
+    .cli-card:hover { background: var(--bg); }
+
+    .cli-icon { width: 30px; height: 30px; color: var(--gold); }
+
+    .cli-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .cli-desc { font-size: 12px; color: var(--muted); line-height: 1.55; }
+
+    /* ── PROCESS ───────────────────────────────────────────────── */
+    .proc-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 0;
+      position: relative;
+      margin-top: clamp(36px,4vw,56px);
+    }
+    .proc-grid::before {
+      content: '';
+      position: absolute;
+      top: 27px;
+      left: calc(12.5% + 16px);
+      right: calc(12.5% + 16px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-line) 60%, transparent);
+    }
+
+    .proc-step { padding: 20px 20px 20px 0; }
+
+    .proc-hex {
+      width: 54px; height: 54px;
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 20px;
+      color: var(--gold);
+      background: var(--bg);
+      clip-path: polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);
+      margin-bottom: 22px;
+    }
+
+    .proc-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 7px;
+    }
+
+    .proc-desc { font-size: 13px; color: var(--muted); line-height: 1.62; }
+
+    /* ── CONTACT ───────────────────────────────────────────────── */
+    #contact { background: var(--panel); overflow: hidden; }
+
+    .contact-bg {
+      position: absolute;
+      top: -60%; right: -12%;
+      width: 55%;
+      aspect-ratio: 1;
+      border: 1px solid var(--gold-line);
+      opacity: 0.14;
+      transform: rotate(18deg);
+      pointer-events: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(40px,7vw,90px);
+      align-items: start;
+      position: relative;
+      z-index: 2;
+    }
+
+    .contact-headline {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(40px,6vw,76px);
+      line-height: 0.92;
+      color: var(--text);
+      margin-bottom: 20px;
+    }
+    .contact-headline .accent { color: var(--gold); }
+
+    .contact-body { font-size: 14px; color: var(--muted); max-width: 370px; margin-bottom: 36px; line-height: 1.72; }
+
+    .contact-methods { display: flex; flex-direction: column; gap: 12px; }
+
+    .c-method {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+      border: 1px solid var(--line);
+      transition: border-color var(--ease), background var(--ease);
+    }
+    .c-method:hover {
+      border-color: var(--gold-line);
+      background: var(--gold-dim);
+    }
+    .c-method-icon { width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; color: var(--gold); flex-shrink: 0; }
+    .c-method-lbl {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: block;
+    }
+    .c-method-val {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: 0.04em;
+      display: block;
+    }
+
+    /* Form */
+    .form-wrap {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      padding: clamp(22px,3vw,38px);
+    }
+
+    .form-ttl {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 22px;
+    }
+
+    .f-grp { margin-bottom: 14px; }
+
+    .f-lbl {
+      display: block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+
+    .f-input, .f-textarea, .f-select {
+      width: 100%;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      padding: 11px 13px;
+      border-radius: var(--radius);
+      transition: border-color var(--ease);
+      outline: none;
+      -webkit-appearance: none;
+      appearance: none;
+    }
+    .f-input::placeholder, .f-textarea::placeholder { color: var(--muted); opacity: 0.45; }
+    .f-input:focus, .f-textarea:focus, .f-select:focus { border-color: var(--gold); }
+    .f-textarea { resize: vertical; min-height: 96px; }
+
+    .f-select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='M2 4l4 4 4-4' stroke='%23888' stroke-width='1.5' fill='none' stroke-linecap='square'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 13px center;
+      padding-right: 36px;
+      cursor: pointer;
+    }
+    .f-select option { background: #111; color: #F5F5F5; }
+
+    .f-submit {
+      width: 100%;
+      padding: 14px;
+      background: var(--gold);
+      color: #0B0B0B;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      transition: background var(--ease), transform var(--ease);
+      min-height: 46px;
+    }
+    .f-submit:hover { background: #dfac1c; transform: translateY(-1px); }
+    .f-submit:active { transform: translateY(0); }
+
+    .f-err { border-color: #c04444 !important; }
+
+    .form-success {
+      display: none;
+      text-align: center;
+      padding: 32px 24px;
+    }
+    .form-success.show { display: block; }
+
+    .fs-icon {
+      width: 46px; height: 46px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 14px;
+      color: var(--gold);
+    }
+
+    .fs-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .fs-msg { font-size: 13px; color: var(--muted); margin-bottom: 20px; line-height: 1.65; }
+    .fs-wa { margin: 0 auto; }
+
+    /* ── FOOTER ────────────────────────────────────────────────── */
+    footer {
+      background: var(--bg);
+      border-top: 1px solid var(--line);
+      padding: 52px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 24px;
+    }
+
+    .ft-brand-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.20em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 6px 0 14px;
+    }
+    .ft-stmt { font-size: 13px; color: var(--muted); opacity: 0.65; line-height: 1.65; max-width: 290px; }
+
+    .ft-col-hd {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .ft-links { display: flex; flex-direction: column; gap: 9px; }
+    .ft-links a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      transition: color var(--ease);
+    }
+    .ft-links a:hover { color: var(--gold); }
+    .ft-plain {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+
+    .ft-social-row {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 16px;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .ft-copy {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      opacity: 0.40;
+    }
+    .ft-loc {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      opacity: 0.40;
+    }
+
+    /* ── RESPONSIVE ────────────────────────────────────────────── */
+    @media (max-width: 1060px) {
+      .svc-grid { grid-template-columns: 1fr; }
+      .rva-grid { grid-template-columns: 1fr 1fr; }
+      .clients-grid { grid-template-columns: repeat(3,1fr); }
+      .proc-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+      .proc-grid::before { display: none; }
+      .impact-grid { grid-template-columns: 1fr; }
+      #why .why-grid { grid-template-columns: 1fr; gap: 40px; }
+      .why-sticky { position: static; }
+      .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid > :first-child { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 768px) {
+      .site-nav, .hdr-right .btn { display: none; }
+      .menu-btn { display: flex; }
+      .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+      .hero-vis { justify-content: center; order: -1; }
+      .hero-frame { max-width: 280px; }
+      .hf-content { flex-direction: row; flex-wrap: wrap; padding: 20px; gap: 16px; }
+      .stat-item { flex: 1; min-width: 80px; }
+      .stat-rule { display: none; }
+      .rva-grid { grid-template-columns: 1fr; }
+      .clients-grid { grid-template-columns: 1fr 1fr; }
+      .proc-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .clients-grid { grid-template-columns: 1fr; }
+      .hero-ctas { flex-direction: column; align-items: stretch; }
+      .hero-ctas .btn { justify-content: center; }
+      .trust-row { gap: 4px 0; }
+    }
+
+    /* ── UTILITY ───────────────────────────────────────────────── */
+    .gold { color: var(--gold); }
+    .mt-12 { margin-top: 12px; }
+    .mt-16 { margin-top: 16px; }
+    .mt-24 { margin-top: 24px; }
+    .center { text-align: center; }
+  </style>
+</head>
+
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     HEADER
+═══════════════════════════════════════════════════════════════ -->
+<header class="site-header" id="site-header" role="banner">
+  <div class="container">
+    <div class="hdr-inner">
+
+      <a href="#hero" class="brand" aria-label="RYZE Media — Home">
+        <!-- Arrow-R mark -->
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line x1="3" y1="3" x2="3" y2="27" stroke="#D4A017" stroke-width="4.5" stroke-linecap="square"/>
+          <path d="M3 3 H17.5 C22.5 3 26.5 5.8 26.5 10.5 C26.5 15.2 22.5 18 17.5 18 H3" stroke="#D4A017" stroke-width="4.5" fill="none" stroke-linecap="square" stroke-linejoin="miter"/>
+          <line x1="12" y1="18" x2="26.5" y2="27" stroke="#D4A017" stroke-width="4.5" stroke-linecap="square"/>
+          <polyline points="22,1 29,1 29,8" stroke="#D4A017" stroke-width="2" fill="none" stroke-linecap="square" stroke-linejoin="miter"/>
+        </svg>
+        <div class="brand-text">
+          <div class="brand-name">RYZE Media</div>
+          <div class="brand-sub">Raise Your Zone Everyday</div>
+        </div>
+      </a>
+
+      <nav class="site-nav" role="navigation" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#why">Why RYZE</a>
+        <a href="#rva">RVA</a>
+        <a href="#impact">Impact</a>
+        <a href="#process">Process</a>
+      </nav>
+
+      <div class="hdr-right">
+        <!-- Social icons -->
+        <div class="social-row hdr-social-row" aria-label="Social media links">
+          <a href="https://www.youtube.com/@RYZEMedia78" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="3"/>
+              <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/raiseyourzoneeveryday?igsh=NGs3ZzU3YWlxdzht&utm_source=qr" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4.5"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+        </div>
+        <div class="hdr-social-divider" aria-hidden="true"></div>
+        <a href="#contact" class="btn btn-primary">
+          Start the Conversation
+          <svg viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 6.5h10M7.5 2.5l4 4-4 4"/></svg>
+        </a>
+        <button class="menu-btn" id="menu-btn" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mob-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- Mobile nav -->
+<nav class="mob-nav" id="mob-nav" role="navigation" aria-label="Mobile navigation">
+  <a href="#services">Services</a>
+  <a href="#why">Why RYZE</a>
+  <a href="#rva">RVA Methodology</a>
+  <a href="#impact">Impact</a>
+  <a href="#clients">Who We Serve</a>
+  <a href="#process">Engagement Process</a>
+  <a href="#contact" class="btn btn-primary">Start the Conversation</a>
+  <div class="mob-social-row" aria-label="Social media links">
+    <a href="https://www.youtube.com/@RYZEMedia78" class="social-icon social-icon-lg" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media on YouTube">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <rect x="2" y="5" width="20" height="14" rx="3"/>
+        <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+      </svg>
+    </a>
+    <a href="https://www.instagram.com/raiseyourzoneeveryday?igsh=NGs3ZzU3YWlxdzht&utm_source=qr" class="social-icon social-icon-lg" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media on Instagram">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5"/>
+        <circle cx="12" cy="12" r="4.5"/>
+        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+      </svg>
+    </a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     01 — HERO
+═══════════════════════════════════════════════════════════════ -->
+<section id="hero" aria-labelledby="hero-h">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="container">
+    <div class="hero-inner">
+
+      <div class="hero-content">
+        <div class="section-label" data-aos="fade-up" data-aos-duration="620">
+          <span class="label">Sports Media · Douala, Cameroon</span>
+        </div>
+
+        <h1 class="headline-xl hero-headline" id="hero-h" data-aos="fade-up" data-aos-duration="700" data-aos-delay="80">
+          COMMAND<br>
+          YOUR <span class="accent">SPORT.</span><br>
+          OWN YOUR<br>
+          MARKET.
+        </h1>
+
+        <p class="hero-sub" data-aos="fade-up" data-aos-duration="700" data-aos-delay="160">
+          RYZE Media builds the content infrastructure, brand visibility, and commercial readiness that sports organizations in Cameroon and Central Africa actually need.
+        </p>
+
+        <div class="hero-ctas" data-aos="fade-up" data-aos-duration="680" data-aos-delay="240">
+          <a href="#contact" class="btn btn-primary">
+            Start the Conversation
+            <svg viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 6.5h10M7.5 2.5l4 4-4 4"/></svg>
+          </a>
+          <a href="#services" class="btn btn-ghost">View Our Services</a>
+        </div>
+
+        <div class="trust-row" data-aos="fade-up" data-aos-duration="600" data-aos-delay="320">
+          <span class="trust-chip">Douala, Cameroon</span>
+          <span class="trust-chip">B2B Sports Media</span>
+          <span class="trust-chip">Content + Marketing + Consulting</span>
+          <span class="trust-chip">Central Africa</span>
+        </div>
+      </div>
+
+      <div class="hero-vis" data-aos="fade-left" data-aos-duration="800" data-aos-delay="160">
+        <div class="hero-frame">
+          <div class="hf-outline" aria-hidden="true"></div>
+          <div class="hf-outline-inner" aria-hidden="true"></div>
+          <div class="hf-corner-tr" aria-hidden="true"></div>
+          <div class="hf-corner-bl" aria-hidden="true"></div>
+          <div class="hf-content">
+            <div class="stat-item">
+              <div class="stat-num"><em>3</em> Service</div>
+              <div class="stat-num">Verticals</div>
+              <div class="stat-desc">Integrated disciplines</div>
+              <div class="stat-rule"></div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num">Central</div>
+              <div class="stat-num"><em>Africa</em></div>
+              <div class="stat-desc">Primary operating region</div>
+              <div class="stat-rule"></div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-num"><em>B2B</em></div>
+              <div class="stat-desc">Sports orgs & sponsors</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     02 — WHAT WE DO
+═══════════════════════════════════════════════════════════════ -->
+<section id="services" aria-labelledby="svc-h">
+  <div class="container">
+
+    <div class="section-intro" data-aos="fade-up">
+      <div class="section-label"><span class="label">01 / What We Do</span></div>
+      <h2 class="headline-lg" id="svc-h">Three Disciplines.<br>One Operating System.</h2>
+      <p>We don't sell fragmented marketing services. RYZE Media operates across three integrated disciplines — built to create visibility, produce professional content, and prepare sports organizations for real commercial growth.</p>
+    </div>
+
+    <div class="svc-grid">
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="svc-num" aria-hidden="true">01</div>
+        <svg class="svc-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <rect x="3" y="7" width="30" height="22" rx="1"/>
+          <path d="M11 21 L15 17 L19 21 L25 14"/>
+          <circle cx="11" cy="21" r="1.5" fill="currentColor" stroke="none"/>
+          <circle cx="25" cy="14" r="1.5" fill="currentColor" stroke="none"/>
+        </svg>
+        <div class="svc-title">Digital Marketing &amp; Advertising</div>
+        <div class="svc-hook">Build audience. Generate attention. Convert sponsors.</div>
+        <p class="svc-desc">Structured campaigns designed for sports audiences — not repurposed consumer playbooks. We build digital presence that makes clubs, athletes, and leagues visible and attractive to commercial partners.</p>
+        <ul class="svc-list">
+          <li>Social media strategy &amp; channel management</li>
+          <li>Paid media &amp; audience targeting</li>
+          <li>Sponsorship proposals &amp; media kit production</li>
+          <li>Campaign planning &amp; performance reporting</li>
+        </ul>
+      </div>
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="svc-num" aria-hidden="true">02</div>
+        <svg class="svc-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <rect x="3" y="5" width="30" height="20" rx="1"/>
+          <path d="M15 13 L24 17.5 L15 22 Z" fill="currentColor" stroke="none"/>
+          <path d="M8 28 L14 25 M22 25 L28 28"/>
+          <line x1="12" y1="28" x2="24" y2="28"/>
+        </svg>
+        <div class="svc-title">Sports Multimedia Production</div>
+        <div class="svc-hook">The content your club should already be making.</div>
+        <p class="svc-desc">From matchday coverage to athlete features and brand storytelling — we produce the visual content that builds audience, demonstrates professionalism, and gives sponsors something to show for their investment.</p>
+        <ul class="svc-list">
+          <li>Match coverage &amp; highlight production</li>
+          <li>Athlete profile videos &amp; interviews</li>
+          <li>Brand video, motion graphics &amp; reels</li>
+          <li>Photography for press &amp; commercial use</li>
+        </ul>
+      </div>
+
+      <div class="svc-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="svc-num" aria-hidden="true">03</div>
+        <svg class="svc-icon" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="18" cy="12" r="5.5"/>
+          <path d="M7 33 C7 26 11 22 18 22 C25 22 29 26 29 33"/>
+          <path d="M25 6 L33 6 L33 14 M33 6 L26 13" stroke-width="1.4"/>
+        </svg>
+        <div class="svc-title">Remote Athletic Consulting</div>
+        <div class="svc-hook">Performance positioning without borders.</div>
+        <p class="svc-desc">The RVA methodology — a structured consulting framework for athletes building international visibility and commercial positioning from within Cameroon and Central Africa, without relocation.</p>
+        <ul class="svc-list">
+          <li>Digital footprint audit &amp; gap analysis</li>
+          <li>International market positioning brief</li>
+          <li>Highlight reel &amp; commercial portfolio development</li>
+          <li>Brand voice &amp; commercial profile setup</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     03 — WHY RYZE
+═══════════════════════════════════════════════════════════════ -->
+<section id="why" aria-labelledby="why-h">
+  <div class="container">
+    <div class="why-grid">
+
+      <div class="why-sticky" data-aos="fade-right">
+        <div class="section-label"><span class="label">02 / Why RYZE</span></div>
+        <h2 class="headline-lg" id="why-h">Built for How <span class="gold">African Sports</span> Actually Operates.</h2>
+        <p>Most agencies selling to sports organizations are repackaging consumer playbooks. RYZE Media was built for this market — with services that match how sports organizations here make decisions, secure partners, and grow.</p>
+      </div>
+
+      <div class="adv-list">
+
+        <div class="adv-item" data-aos="fade-up" data-aos-delay="0">
+          <div class="adv-title">Sports-Specific Execution</div>
+          <p class="adv-desc">We operate exclusively in sports. Our content frameworks, campaign structures, and consulting methodology are built for sports audiences, sports media cycles, and sports commercial relationships — not adapted from retail or consumer tech.</p>
+        </div>
+
+        <div class="adv-item" data-aos="fade-up" data-aos-delay="70">
+          <div class="adv-title">Integrated Across All Three Disciplines</div>
+          <p class="adv-desc">Content production, digital marketing, and athlete consulting under one engagement. When your media team and marketing team are the same team, you get consistent positioning — not conflicting messages from separate vendors.</p>
+        </div>
+
+        <div class="adv-item" data-aos="fade-up" data-aos-delay="140">
+          <div class="adv-title">Commercial Readiness, Not Just Visibility</div>
+          <p class="adv-desc">Growing an audience is a tactic. Making your organization sponsor-ready, media-attractive, and commercially viable is the goal. Every engagement is anchored to outcomes that move your organization toward real partnerships and revenue.</p>
+        </div>
+
+        <div class="adv-item" data-aos="fade-up" data-aos-delay="210">
+          <div class="adv-title">Central Africa Market Intelligence</div>
+          <p class="adv-desc">We know the media landscape, sponsor appetite, and audience behavior in Cameroon and across Central Africa. Campaigns are calibrated for where you actually operate — not where a foreign agency assumes you operate.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     04 — RVA METHODOLOGY
+═══════════════════════════════════════════════════════════════ -->
+<section id="rva" aria-labelledby="rva-h">
+  <div class="container">
+
+    <div class="rva-intro" data-aos="fade-up">
+      <div class="section-label"><span class="label">03 / The RVA Methodology</span></div>
+      <h2 class="headline-lg" id="rva-h">Remote Visibility Architecture</h2>
+      <p>A structured four-phase consulting framework for athletes pursuing international visibility and commercial positioning — executed remotely, without relocation, from Cameroon and Central Africa.</p>
+    </div>
+
+    <div class="rva-grid">
+
+      <div class="rva-step" data-aos="fade-up" data-aos-delay="0">
+        <div class="rva-ghost" aria-hidden="true">01</div>
+        <div class="rva-badge">Phase One</div>
+        <div class="rva-title">ASSESS</div>
+        <p class="rva-desc">Full audit of the athlete's current digital presence, brand assets, highlight availability, and commercial positioning gaps. We identify exactly where visibility is being lost and what the target market requires.</p>
+      </div>
+
+      <div class="rva-step" data-aos="fade-up" data-aos-delay="80">
+        <div class="rva-ghost" aria-hidden="true">02</div>
+        <div class="rva-badge">Phase Two</div>
+        <div class="rva-title">ARCHITECT</div>
+        <p class="rva-desc">Build the visibility strategy: target markets, content calendar, brand voice, international positioning brief, and commercial profile aligned to specific club or sponsor requirements.</p>
+      </div>
+
+      <div class="rva-step" data-aos="fade-up" data-aos-delay="160">
+        <div class="rva-ghost" aria-hidden="true">03</div>
+        <div class="rva-badge">Phase Three</div>
+        <div class="rva-title">ACTIVATE</div>
+        <p class="rva-desc">Deploy: content production, professional profile setup, highlight reel delivery, social media activation, and targeted engagement with media outlets and commercial partners in identified markets.</p>
+      </div>
+
+      <div class="rva-step" data-aos="fade-up" data-aos-delay="240">
+        <div class="rva-ghost" aria-hidden="true">04</div>
+        <div class="rva-badge">Phase Four</div>
+        <div class="rva-title">ADVANCE</div>
+        <p class="rva-desc">Monitor performance, refine positioning based on market feedback, and scale outreach to new markets and partner networks as the athlete's career and profile continue to develop.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     05 — SELECTED IMPACT
+═══════════════════════════════════════════════════════════════ -->
+<section id="impact" aria-labelledby="impact-h">
+  <div class="container">
+
+    <div data-aos="fade-up">
+      <div class="section-label"><span class="label">04 / Selected Impact</span></div>
+      <h2 class="headline-lg" id="impact-h">Proof of Work</h2>
+      <p class="impact-note">Representative outcomes — the type of results our engagements are designed to deliver. Client details protected by default.</p>
+    </div>
+
+    <div class="impact-grid">
+
+      <div class="imp-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="imp-type"><span class="label">Digital Marketing Engagement</span></div>
+        <div class="imp-title">Regional Club Digital Build</div>
+        <p class="imp-desc">A football club in the Littoral region with no structured digital presence. RYZE Media built a complete content program, social architecture, and sponsor-ready media kit from the ground up.</p>
+        <div class="imp-metrics">
+          <div class="metric">
+            <div class="metric-val">90</div>
+            <div class="metric-lbl">Days to launch-ready digital presence</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">3×</div>
+            <div class="metric-lbl">Audience growth from baseline</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">1</div>
+            <div class="metric-lbl">Sponsor-ready media kit delivered</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="imp-card" data-aos="fade-up" data-aos-delay="80">
+        <div class="imp-type"><span class="label">RVA Methodology Engagement</span></div>
+        <div class="imp-title">International Athlete Positioning</div>
+        <p class="imp-desc">A professional basketball player transitioning toward an international market. RVA engagement delivered a full positioning brief, commercial profile, and production-ready highlight package.</p>
+        <div class="imp-metrics">
+          <div class="metric">
+            <div class="metric-val">4</div>
+            <div class="metric-lbl">Target markets identified &amp; briefed</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">1</div>
+            <div class="metric-lbl">Professional highlight reel produced</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">60</div>
+            <div class="metric-lbl">Days from brief to commercial profile</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="imp-card" data-aos="fade-up" data-aos-delay="160">
+        <div class="imp-type"><span class="label">Multimedia Production Engagement</span></div>
+        <div class="imp-title">Corporate Sponsorship Campaign</div>
+        <p class="imp-desc">A corporate brand entering the Douala sports scene for the first time. Full campaign package produced: photography, event video coverage, activation support, and post-event reporting for partner visibility.</p>
+        <div class="imp-metrics">
+          <div class="metric">
+            <div class="metric-val">200+</div>
+            <div class="metric-lbl">Usable assets delivered</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">1</div>
+            <div class="metric-lbl">Complete event campaign package</div>
+          </div>
+          <div class="metric">
+            <div class="metric-val">14</div>
+            <div class="metric-lbl">Day turnaround post-event</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     06 — WHO WE SERVE
+═══════════════════════════════════════════════════════════════ -->
+<section id="clients" aria-labelledby="clients-h">
+  <div class="container">
+
+    <div class="section-intro" data-aos="fade-up">
+      <div class="section-label"><span class="label">05 / Who We Serve</span></div>
+      <h2 class="headline-lg" id="clients-h">Every Serious<br>Sports Organization.</h2>
+      <p>RYZE Media works with any sports entity building with intention — clubs, athletes, academies, leagues, and the brands that want to reach them in Cameroon and Central Africa.</p>
+    </div>
+
+    <div class="clients-grid">
+
+      <div class="cli-card" data-aos="fade-up" data-aos-delay="0">
+        <svg class="cli-icon" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="15" cy="15" r="11"/>
+          <path d="M15 4 C15 4 8 9 8 15 C8 21 15 26 15 26 C15 26 22 21 22 15 C22 9 15 4 15 4Z"/>
+          <line x1="4" y1="15" x2="26" y2="15"/>
+        </svg>
+        <div class="cli-name">Football &amp; Basketball Clubs</div>
+        <p class="cli-desc">Club management seeking sponsor-ready digital presence, match coverage, and structured audience development.</p>
+      </div>
+
+      <div class="cli-card" data-aos="fade-up" data-aos-delay="60">
+        <svg class="cli-icon" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <circle cx="15" cy="10" r="5"/>
+          <path d="M6 28 C6 22 9.5 18 15 18 C20.5 18 24 22 24 28"/>
+          <path d="M21 4 L27 4 L27 10 M27 4 L21 10"/>
+        </svg>
+        <div class="cli-name">Professional Athletes</div>
+        <p class="cli-desc">Individual players building international visibility, commercial profiles, and market-ready highlight packages.</p>
+      </div>
+
+      <div class="cli-card" data-aos="fade-up" data-aos-delay="120">
+        <svg class="cli-icon" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <rect x="4" y="14" width="22" height="12" rx="1"/>
+          <path d="M9 14 V8 C9 5.8 11.5 4 15 4 C18.5 4 21 5.8 21 8 V14"/>
+          <circle cx="15" cy="20" r="2" fill="currentColor" stroke="none"/>
+        </svg>
+        <div class="cli-name">Academies &amp; Training Centers</div>
+        <p class="cli-desc">Development programs building brand identity, recruitment materials, and sponsor-facing media assets.</p>
+      </div>
+
+      <div class="cli-card" data-aos="fade-up" data-aos-delay="180">
+        <svg class="cli-icon" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <rect x="3" y="3" width="24" height="24" rx="1"/>
+          <path d="M9 15 L13 19 L21 11"/>
+        </svg>
+        <div class="cli-name">Leagues &amp; Governing Bodies</div>
+        <p class="cli-desc">Competition organizers seeking professional media coverage, broadcast content, and digital distribution infrastructure.</p>
+      </div>
+
+      <div class="cli-card" data-aos="fade-up" data-aos-delay="240">
+        <svg class="cli-icon" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+          <path d="M4 22 L15 6 L26 22"/>
+          <rect x="10" y="15" width="10" height="7"/>
+          <line x1="15" y1="15" x2="15" y2="22"/>
+        </svg>
+        <div class="cli-name">Corporate Sponsors &amp; Brands</div>
+        <p class="cli-desc">Companies entering the Cameroon and Central Africa sports market seeking activation, coverage, and commercial partnership.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     07 — HOW ENGAGEMENT WORKS
+═══════════════════════════════════════════════════════════════ -->
+<section id="process" aria-labelledby="proc-h">
+  <div class="container">
+
+    <div class="section-intro" data-aos="fade-up">
+      <div class="section-label"><span class="label">06 / How Engagement Works</span></div>
+      <h2 class="headline-lg" id="proc-h">Simple. Structured.<br>Accountable.</h2>
+      <p>No bloated onboarding. No ambiguous deliverables. Every engagement follows four steps — from first contact to final delivery.</p>
+    </div>
+
+    <div class="proc-grid">
+
+      <div class="proc-step" data-aos="fade-up" data-aos-delay="0">
+        <div class="proc-hex" aria-hidden="true">01</div>
+        <div class="proc-title">Brief</div>
+        <p class="proc-desc">Share your objective — what you're building, who you're reaching, what you need. We listen first and define scope together before anything else moves.</p>
+      </div>
+
+      <div class="proc-step" data-aos="fade-up" data-aos-delay="80">
+        <div class="proc-hex" aria-hidden="true">02</div>
+        <div class="proc-title">Scope</div>
+        <p class="proc-desc">Receive a focused engagement proposal with clear deliverables, timeline, and commercial terms. No inflated packages. No ambiguity about what you're getting.</p>
+      </div>
+
+      <div class="proc-step" data-aos="fade-up" data-aos-delay="160">
+        <div class="proc-hex" aria-hidden="true">03</div>
+        <div class="proc-title">Build</div>
+        <p class="proc-desc">We execute the agreed scope with precision. You're updated at defined intervals — not left in the dark until delivery day. Accountability is built into the process.</p>
+      </div>
+
+      <div class="proc-step" data-aos="fade-up" data-aos-delay="240">
+        <div class="proc-hex" aria-hidden="true">04</div>
+        <div class="proc-title">Deliver</div>
+        <p class="proc-desc">You receive the full output. We provide context, guidance on next steps, and a clear path to continued engagement if the scope needs to expand.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="sep"></div>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     08 — CONTACT / CTA
+═══════════════════════════════════════════════════════════════ -->
+<section id="contact" aria-labelledby="contact-h">
+  <div class="contact-bg" aria-hidden="true"></div>
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- Left copy -->
+      <div data-aos="fade-right">
+        <div class="section-label"><span class="label">07 / Get in Touch</span></div>
+        <h2 class="contact-headline" id="contact-h">The Work<br>Starts <span class="accent">Here.</span></h2>
+        <p class="contact-body">If you're building a serious sports organization or positioning a competitive athlete for the market, reach out. We scope engagements efficiently and respond within 24 hours.</p>
+
+        <div class="contact-methods">
+
+          <a href="https://wa.me/237697656159?text=Hello%20RYZE%20Media,%20I'd%20like%20to%20discuss%20an%20engagement." class="c-method" target="_blank" rel="noopener noreferrer">
+            <div class="c-method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 00-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </div>
+            <div>
+              <span class="c-method-lbl">WhatsApp</span>
+              <span class="c-method-val">+237 697 656 159</span>
+            </div>
+          </a>
+
+          <a href="mailto:ryzemediainfo@gmail.com" class="c-method" target="_blank" rel="noopener noreferrer">
+            <div class="c-method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="1"/>
+                <path d="M2 4 L12 14 L22 4"/>
+              </svg>
+            </div>
+            <div>
+              <span class="c-method-lbl">Email</span>
+              <span class="c-method-val">ryzemediainfo@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="https://www.youtube.com/@RYZEMedia78" class="c-method" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media YouTube channel">
+            <div class="c-method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="3"/>
+                <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <div>
+              <span class="c-method-lbl">YouTube</span>
+              <span class="c-method-val">@RYZEMedia78</span>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/raiseyourzoneeveryday?igsh=NGs3ZzU3YWlxdzht&utm_source=qr" class="c-method" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media on Instagram">
+            <div class="c-method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4.5"/>
+                <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <div>
+              <span class="c-method-lbl">Instagram</span>
+              <span class="c-method-val">@raiseyourzoneeveryday</span>
+            </div>
+          </a>
+
+          <div class="c-method" style="cursor:default;">
+            <div class="c-method-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                <circle cx="12" cy="9" r="2.5"/>
+              </svg>
+            </div>
+            <div>
+              <span class="c-method-lbl">Location</span>
+              <span class="c-method-val">Douala, Cameroon</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Right form -->
+      <div class="form-wrap" data-aos="fade-left">
+
+        <div id="form-container">
+          <div class="form-ttl">Send a Brief Message</div>
+
+          <form id="contact-form" novalidate>
+            <div class="f-grp">
+              <label class="f-lbl" for="f-name">Your Name / Organization</label>
+              <input class="f-input" type="text" id="f-name" name="name" placeholder="Lionel Nkemdirim / Douala FC" required autocomplete="name" />
+            </div>
+            <div class="f-grp">
+              <label class="f-lbl" for="f-contact">Email or WhatsApp Number</label>
+              <input class="f-input" type="text" id="f-contact" name="contact" placeholder="your@email.com or +237 6XX XXX XXX" required />
+            </div>
+            <div class="f-grp">
+              <label class="f-lbl" for="f-service">Service Area</label>
+              <select class="f-select" id="f-service" name="service">
+                <option value="" disabled selected>Select a service area</option>
+                <option>Digital Marketing &amp; Advertising</option>
+                <option>Sports Multimedia Production</option>
+                <option>Remote Athletic Consulting (RVA)</option>
+                <option>Multiple Services / Not Sure Yet</option>
+              </select>
+            </div>
+            <div class="f-grp">
+              <label class="f-lbl" for="f-message">Your Objective</label>
+              <textarea class="f-textarea" id="f-message" name="message" placeholder="Describe what you're building and what you need..." required></textarea>
+            </div>
+            <button type="submit" class="f-submit">Send Message</button>
+          </form>
+        </div>
+
+        <div class="form-success" id="form-success" role="alert" aria-live="polite">
+          <div class="fs-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <div class="fs-title">Message Ready</div>
+          <p class="fs-msg">Your brief has been received. We'll review it and respond within 24 hours. For faster response, reach us directly on WhatsApp.</p>
+          <a href="https://wa.me/237697656159?text=Hello%20RYZE%20Media,%20I'd%20like%20to%20discuss%20an%20engagement." class="btn btn-primary fs-wa" target="_blank" rel="noopener noreferrer">
+            Open WhatsApp
+            <svg viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M1.5 6.5h10M7.5 2.5l4 4-4 4"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#hero" class="brand" aria-label="RYZE Media">
+          <svg width="26" height="26" viewBox="0 0 30 30" fill="none" aria-hidden="true">
+            <line x1="3" y1="3" x2="3" y2="27" stroke="#D4A017" stroke-width="4.5" stroke-linecap="square"/>
+            <path d="M3 3 H17.5 C22.5 3 26.5 5.8 26.5 10.5 C26.5 15.2 22.5 18 17.5 18 H3" stroke="#D4A017" stroke-width="4.5" fill="none" stroke-linecap="square" stroke-linejoin="miter"/>
+            <line x1="12" y1="18" x2="26.5" y2="27" stroke="#D4A017" stroke-width="4.5" stroke-linecap="square"/>
+            <polyline points="22,1 29,1 29,8" stroke="#D4A017" stroke-width="2" fill="none" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+          <div class="brand-text">
+            <div class="brand-name">RYZE Media</div>
+          </div>
+        </a>
+        <div class="ft-brand-sub">Raise Your Zone Everyday</div>
+        <p class="ft-stmt">Sports media, content production, and commercial consulting for Cameroon and Central Africa. Built for organizations building seriously.</p>
+        <div class="ft-social-row" aria-label="Follow RYZE Media">
+          <a href="https://www.youtube.com/@RYZEMedia78" class="social-icon social-icon-lg" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="2" y="5" width="20" height="14" rx="3"/>
+              <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://www.instagram.com/raiseyourzoneeveryday?igsh=NGs3ZzU3YWlxdzht&utm_source=qr" class="social-icon social-icon-lg" target="_blank" rel="noopener noreferrer" aria-label="RYZE Media on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4.5"/>
+              <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="ft-col-hd">Services</div>
+        <nav class="ft-links" aria-label="Footer services">
+          <a href="#services">Digital Marketing</a>
+          <a href="#services">Multimedia Production</a>
+          <a href="#services">Remote Athletic Consulting</a>
+          <a href="#rva">RVA Methodology</a>
+        </nav>
+      </div>
+
+      <div>
+        <div class="ft-col-hd">Contact</div>
+        <div class="ft-links">
+          <a href="https://wa.me/237697656159?text=Hello%20RYZE%20Media,%20I'd%20like%20to%20discuss%20an%20engagement." target="_blank" rel="noopener noreferrer">WhatsApp: +237 697 656 159</a>
+          <a href="mailto:ryzemediainfo@gmail.com" target="_blank" rel="noopener noreferrer">ryzemediainfo@gmail.com</a>
+          <a href="https://www.youtube.com/@RYZEMedia78" target="_blank" rel="noopener noreferrer">YouTube: @RYZEMedia78</a>
+          <a href="https://www.instagram.com/raiseyourzoneeveryday?igsh=NGs3ZzU3YWlxdzht&utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram: @raiseyourzoneeveryday</a>
+          <span class="ft-plain">Douala, Cameroon</span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span class="ft-copy">© 2025 RYZE Media. All rights reserved.</span>
+      <div class="ft-loc">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+          <path d="M5.5 1C3.57 1 2 2.57 2 4.5c0 2.6 3.5 6 3.5 6s3.5-3.4 3.5-6C9 2.57 7.43 1 5.5 1Z"/>
+          <circle cx="5.5" cy="4.5" r="1"/>
+        </svg>
+        Douala, Cameroon
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<!-- AOS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  /* ── AOS INIT ──────────────────────────────────────────────── */
+  (function () {
+    var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (typeof AOS !== 'undefined') {
+      AOS.init({
+        duration: 680,
+        once: true,
+        offset: 56,
+        easing: 'ease-out-quart',
+        disable: prefersReduced
+      });
+    }
+  })();
+
+  /* ── HEADER SCROLL STATE ──────────────────────────────────── */
+  (function () {
+    var hdr = document.getElementById('site-header');
+    if (!hdr) return;
+    function onScroll() {
+      hdr.classList.toggle('scrolled', window.scrollY > 18);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  })();
+
+  /* ── MOBILE NAV ────────────────────────────────────────────── */
+  (function () {
+    var btn = document.getElementById('menu-btn');
+    var nav = document.getElementById('mob-nav');
+    if (!btn || !nav) return;
+
+    function close() {
+      nav.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    btn.addEventListener('click', function () {
+      var opening = !nav.classList.contains('open');
+      if (opening) {
+        nav.classList.add('open');
+        btn.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+      } else {
+        close();
+      }
+    });
+
+    nav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', close);
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!btn.contains(e.target) && !nav.contains(e.target)) close();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') close();
+    });
+  })();
+
+  /* ── SMOOTH SCROLL ─────────────────────────────────────────── */
+  (function () {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var hdrH = parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hdr')) || 68;
+    document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        var id = a.getAttribute('href');
+        if (id === '#') return;
+        var target = document.querySelector(id);
+        if (!target) return;
+        e.preventDefault();
+        var top = target.getBoundingClientRect().top + window.scrollY - hdrH - 8;
+        window.scrollTo({ top: top, behavior: 'smooth' });
+      });
+    });
+  })();
+
+  /* ── CONTACT FORM ──────────────────────────────────────────── */
+  (function () {
+    var form      = document.getElementById('contact-form');
+    var container = document.getElementById('form-container');
+    var success   = document.getElementById('form-success');
+    if (!form || !container || !success) return;
+
+    function markError(field) {
+      field.classList.add('f-err');
+      field.addEventListener('input', function () {
+        field.classList.remove('f-err');
+      }, { once: true });
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      var name    = document.getElementById('f-name');
+      var contact = document.getElementById('f-contact');
+      var message = document.getElementById('f-message');
+
+      var valid = true;
+      [name, contact, message].forEach(function (f) {
+        if (!f.value.trim()) { markError(f); valid = false; }
+      });
+      if (!valid) return;
+
+      // Show success
+      container.style.display = 'none';
+      success.classList.add('show');
+
+      // Build mailto (silent — non-blocking)
+      try {
+        var subj = encodeURIComponent('RYZE Media Inquiry — ' + name.value.trim());
+        var body = encodeURIComponent(
+          'Name / Organization: ' + name.value.trim() +
+          '\nContact: ' + contact.value.trim() +
+          '\n\nObjective:\n' + message.value.trim()
+        );
+        var ml = document.createElement('a');
+        ml.href = 'mailto:ryzemediainfo@gmail.com?subject=' + subj + '&body=' + body;
+        ml.style.display = 'none';
+        document.body.appendChild(ml);
+        ml.click();
+        document.body.removeChild(ml);
+      } catch (err) { /* silent */ }
+    });
+  })();
+</script>
+
+</body>
+</html>
